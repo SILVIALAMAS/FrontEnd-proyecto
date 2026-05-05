@@ -17,9 +17,26 @@ body {
    ======================================== */
 
 header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
   background-color: #333;
   color: white;
   padding: 1rem;
+}
+
+header .logo {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
 }
 
 nav ul {
@@ -129,6 +146,38 @@ button {
 
 button:hover {
   background-color: #555;
+}
+
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.bg-secondary {
+  background-color: #6c757d;
+}
+
+.text-dark {
+  color: #212529;
+}
+
+.card-button {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.card-button:hover {
+  background-color: #ff4c4c;
+  transform: translateY(-2px);
 }
 
 /* ========================================
